@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PYTHON.NET — Образовательная платформа</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">
+                <img src="https://img3.creatium.io/disk2/9d/fe/d9/3f7cc9e7f1621a192bed8d0f440521a378/7.png" alt="Logo">
+                <span>PYTHON.NET</span>
+            </div>
+
+            <button class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#home">Главная</a>
+                <a href="#how-it-works">Обучение</a>
+                <a href="#for">Курсы</a>
+                <a href="#about">О нас</a>
+                <a href="javascript:void(0)" class="open-feedback-modal">Обратная связь</a>
+                <button class="btn-sm open-lead-modal">Записаться</button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Добро пожаловать в PYTHON.NET</h1>
+            <p class="hero-description">Станьте востребованным разработчиком под руководством экспертов. Мы учим писать чистый код и решать реальные задачи.</p>
+            <div class="stats">
+                <div class="stat-item"><strong>100+</strong><span>студентов</span></div>
+                <div class="stat-item"><strong>10</strong><span>курсов</span></div>
+                <div class="stat-item"><strong>5 лет</strong><span>опыта</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="title-border-wrap">
+                <h2 class="section-title-center">Как проходит обучение.</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <img src="https://i.1.creatium.io/05/5c/89/2d13312cf92da7a1765e556837432f57c2/Group.png" alt="">
+                    <p>Смотрите видеоуроки</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <img src="https://i.1.creatium.io/c1/ea/00/30edf967019d1fce757d0db8a0a3d90b2b/Group-1.png" alt="">
+                    <p>Выполняете задания</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <img src="https://i.1.creatium.io/5a/a8/94/4dd80b8311beff05a9af8875b23b07777e/Group-33.png" alt="">
+                    <p>Получаете результат</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mentor-section">
+        <div class="container">
+            <div class="mentor-card">
+                <div class="mentor-image">
+                    <img src="https://img3.creatium.io/disk2/9d/fe/d9/3f7cc9e7f1621a192bed8d0f440521a378/7.png" alt="Mentor">
+                </div>
+                <div class="mentor-info">
+                    <span class="badge">Наставник</span>
+                    <h2>Александр Питонов</h2>
+                    <p>Senior Developer с опытом 8 лет. Прошел путь от стажера до тимлида в международных IT-гигантах.</p>
+                    <button class="btn-sm open-feedback-modal">Задать вопрос</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="for" class="courses">
+        <div class="container">
+            <h2 class="section-title">Выберите свою траекторию:</h2>
+            <div class="course-grid">
+                <div class="course-card"><h3>Курс "Основы"</h3><p>Для тех, кто никогда не писал код.</p></div>
+                <div class="course-card"><h3>Курс "Профи"</h3><p>Глубокое погружение в бэкенд.</p></div>
+                <div class="course-card"><h3>Data Science</h3><p>Анализ данных на Python.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="title-border-wrap" style="text-align: left; margin-bottom: 20px;">
+                    <h2 class="section-title-center" style="border-style: solid;">О нашем проекте</h2>
+                </div>
+                <p class="about-text">
+                    <strong>PYTHON.NET</strong> — это современная образовательная экосистема для тех, кто хочет освоить программирование с нуля или прокачать текущие навыки. Мы верим, что обучение должно быть практическим, поэтому 80% нашего курса — это написание кода.
+                </p>
+                <p class="about-text">
+                    Наши выпускники работают в ведущих технологических компаниях, создавая сложные бэкенд-системы и анализируя данные. Присоединяйтесь к сообществу профессионалов!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <button class="btn-lg open-lead-modal">Записаться на курс</button>
+        </div>
+    </footer>
+
+    <div id="modalLead" class="modal-overlay">
+        <div class="modal-wrapper">
+            <button class="modal-close">&times;</button>
+            <h2>Заявка</h2>
+            <form id="leadForm">
+                <input type="text" placeholder="Имя" required>
+                <input type="email" placeholder="Эл.почта" required>
+                <button type="submit" class="btn-submit-green">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="modalFeedback" class="modal-overlay">
+        <div class="modal-wrapper">
+            <button class="modal-close">&times;</button>
+            <h2>Вопрос</h2>
+            <form id="feedbackForm">
+                <input type="text" placeholder="TG / Email" required>
+                <textarea rows="3" placeholder="Ваш вопрос"></textarea>
+                <button type="submit" class="btn-submit-blue">Спросить</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="toast" class="toast-notification">
+        <div class="toast-content">
+            <span class="toast-icon">✅</span>
+            <div>
+                <strong>Успешно!</strong>
+                <p>Заявка отправлена, ответим в течение часа.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
